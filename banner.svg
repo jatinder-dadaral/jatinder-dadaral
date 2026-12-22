@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="302" viewBox="0 0 860 302" role="img" aria-label="Jatinder Dadaral, Penetration Tester">
+<style>
+  text { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace; font-size: 17px; white-space: pre; }
+  .p { fill: #3fb950; font-weight: 700; } .d { fill: #58a6ff; font-weight: 700; }
+  .c { fill: #e6edf3; } .o { fill: #8b949e; } .t { fill: #58a6ff; font-weight: 700; }
+  .ttl { fill: #8b949e; font-size: 13px; }
+</style>
+<rect x="0.5" y="0.5" width="859" height="301" rx="12" fill="#0d1117" stroke="#30363d"/>
+<path d="M12.5 0.5 H847.5 A12 12 0 0 1 859.5 12.5 V38 H0.5 V12.5 A12 12 0 0 1 12.5 0.5 Z" fill="#161b22"/>
+<line x1="0.5" y1="38" x2="859.5" y2="38" stroke="#30363d"/>
+<circle cx="22" cy="19" r="6" fill="#ff5f56"/><circle cx="42" cy="19" r="6" fill="#ffbd2e"/><circle cx="62" cy="19" r="6" fill="#27c93f"/>
+<text x="430" y="24" text-anchor="middle" class="ttl">jatinder@kali: ~</text>
+<clipPath id="c0"><rect x="0" y="54" height="30" width="196"><animate attributeName="width" from="196" to="860" begin="0.8999999999999999s" dur="4.8s" fill="freeze"/></rect></clipPath>
+<g visibility="hidden"><set attributeName="visibility" to="visible" begin="0.6s" fill="freeze"/><g clip-path="url(#c0)"><text x="24" y="76"><tspan class="p">jatinder@kali</tspan><tspan class="c">:</tspan><tspan class="d">~</tspan><tspan class="c">$ </tspan><tspan class="c">whoami</tspan></text></g></g>
+<g visibility="hidden"><set attributeName="visibility" to="visible" begin="2.0s" fill="freeze"/><text x="24" y="110" class="o">Jatinder Dadaral · Penetration Tester · Web, API &amp; Network VAPT</text></g>
+<clipPath id="c2"><rect x="0" y="122" height="30" width="196"><animate attributeName="width" from="196" to="860" begin="3.0s" dur="6.4s" fill="freeze"/></rect></clipPath>
+<g visibility="hidden"><set attributeName="visibility" to="visible" begin="2.7s" fill="freeze"/><g clip-path="url(#c2)"><text x="24" y="144"><tspan class="p">jatinder@kali</tspan><tspan class="c">:</tspan><tspan class="d">~</tspan><tspan class="c">$ </tspan><tspan class="c">cat certs.txt</tspan></text></g></g>
+<g visibility="hidden"><set attributeName="visibility" to="visible" begin="4.5s" fill="freeze"/><text x="24" y="178" class="o">eJPT (95%) · TryHackMe Top 1% · responsible disclosures: 3 fixed</text></g>
+<clipPath id="c4"><rect x="0" y="190" height="30" width="196"><animate attributeName="width" from="196" to="860" begin="5.5s" dur="5.6s" fill="freeze"/></rect></clipPath>
+<g visibility="hidden"><set attributeName="visibility" to="visible" begin="5.2s" fill="freeze"/><g clip-path="url(#c4)"><text x="24" y="212"><tspan class="p">jatinder@kali</tspan><tspan class="c">:</tspan><tspan class="d">~</tspan><tspan class="c">$ </tspan><tspan class="c">ls ~/tools</tspan></text></g></g>
+<g visibility="hidden"><set attributeName="visibility" to="visible" begin="6.8s" fill="freeze"/><text x="24" y="246" class="t">reconwatch/</text></g>
+<g visibility="hidden"><set attributeName="visibility" to="visible" begin="7.3s" fill="freeze"/><text x="24" y="280"><tspan class="p">jatinder@kali</tspan><tspan class="c">:</tspan><tspan class="d">~</tspan><tspan class="c">$ </tspan><tspan class="c">█<animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.5;0.5;1" dur="1s" repeatCount="indefinite"/></tspan></text></g>
+</svg>

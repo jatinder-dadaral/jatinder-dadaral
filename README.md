@@ -1,5 +1,5 @@
 <div align="center">
-  <img height="160" style="border-radius:50%" src="https://avatars.githubusercontent.com/u/78757940?v=4" />
+  <img width="860" alt="jatinder@kali:~$ whoami – Jatinder Dadaral, Penetration Tester" src="./banner.svg" />
 </div>
 
 <div align="center">
